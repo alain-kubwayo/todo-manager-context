@@ -67,3 +67,34 @@ Open the local URL displayed in your terminal, usually:
 ## Important
 
 Make sure the backend is running and the API URL is correctly configured before testing the authentication flow.
+
+# Challenge: Add Theme Switching Using Context API
+
+## Your Task
+
+Clone the project repository and extend the existing application by implementing a theme-switching feature using **React Context API**.
+
+## Requirements
+
+1. Create a `ThemeContext` to manage the application's theme.
+2. Support two themes: `light` and `dark`.
+3. Create a custom hook called `useTheme()` to access the current theme and the function for switching themes.
+4. Add a theme toggle button to the Navbar.
+5. When the user switches themes, the entire application should update, including the Navbar, Sidebar and Main Content.
+6. The application should start in Light Mode.
+
+## Important Instructions
+
+- Do not pass the theme through props.
+- Do not create separate theme states in individual components.
+- Use Context API to share the theme across components.
+- Use TypeScript to define your context types.
+- Keep the existing application structure and functionality intact.
+
+## Bonus Challenge
+
+Make the application remember the user's selected theme even after refreshing the browser using `localStorage`.
+
+## Expected Outcome
+
+A working Light/Dark Mode feature implemented using React Context API, without prop drilling.
